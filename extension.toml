@@ -1,7 +1,7 @@
-id = "claude-paper"
-name = "Claude Paper"
-version = "0.2.0"
+id = "loi-paper"
+name = "Loi Paper"
+version = "0.3.0"
 schema_version = 1
 authors = ["Aliaksei <aliaksei.loi@fr.team>"]
-description = "A Zed theme inspired by the warm paper aesthetic of Claude.ai and Claude Code — cream surfaces in light mode, soft charcoal in dark mode, with restrained coral accents. Not affiliated with Anthropic."
-repository = "https://github.com/aliaksei-loi/zed-claude-paper"
+description = "A warm-paper Zed theme: cream surfaces in light mode, soft charcoal in dark mode, with restrained coral accents reserved for cursor, links, tags, and emphasis."
+repository = "https://github.com/aliaksei-loi/zed-loi-paper"
